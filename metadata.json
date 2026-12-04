@@ -1,0 +1,6 @@
+{
+  "name": "FarmFeed AI",
+  "description": "Portable livestock feed quality assessment and smart cattle feed formulation system for Bajra, Moth Bean, and crop residues.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
